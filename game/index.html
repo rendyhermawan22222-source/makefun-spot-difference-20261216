@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Semburat Fajar — Spot the Difference: 8 dawn scenes, 56 fair differences</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%85%3C/text%3E%3C/svg%3E">
+<style>
+  html,body{margin:0;padding:0;background:#241b4d;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:system-ui,sans-serif;color:#e8d8ff}
+  canvas{width:min(1280px,100vw);height:auto;display:block;cursor:crosshair;border-radius:10px;box-shadow:0 18px 60px rgba(0,0,0,.6)}
+  p{margin:10px 16px 14px;font-size:14px;text-align:center;max-width:1120px;line-height:1.55}
+  b{color:#ffd94d}
+  html.shot body{justify-content:flex-start} html.shot p{display:none} html.shot canvas{border-radius:0;box-shadow:none}
+</style>
+<script>if(new URLSearchParams(location.search).has('shot'))document.documentElement.className='shot';</script>
+</head>
+<body>
+<canvas id="cv" width="1280" height="720" aria-label="Semburat Fajar spot the difference game"></canvas>
+<p><b>How to play:</b> two near-identical dawn pictures side by side, <b>7 fair differences</b> hiding in each of
+<b>8 scenes</b> (56 total) — a floating market, a greenhouse, a harbour, clocktower rooftops, a coral reef,
+the dawn train, misty tea terraces and an observatory. Click either picture to mark one; green rings and a big
+<b>“x/7 FOUND · y REMAIN”</b> counter track the hunt.
+<b>Score:</b> +300 per find, +50 per streak step, −50 wrong click, −150 hint, time bonus up to +900 per scene.
+<b>Keys:</b> arrows + Enter (crosshair) · H hint · M magnifier lens · N next scene · 1–8 jump · R restart · P pause · S sound.</p>
+<script type="module" src="./src/game.js"></script>
+</body>
+</html>
